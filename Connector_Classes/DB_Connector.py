@@ -22,32 +22,9 @@ class DatabaseConnector:
         # df.to_sql('sales_txn', engine, if_exists='replace', index=False)
         print("✅ Data loaded successfully!")
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+"""
+# Below code is to directly connect to and write to Db 
+'''
 # # accessing and printing value
 # DB_SERVER = os.getenv("DB_SERVER")   
 # DB_DATABASE = os.getenv("DB_DATABASE")     #print(os.getenv("DB_SERVER"))
@@ -69,3 +46,4 @@ class DatabaseConnector:
 # # df.to_sql('sales_txn', engine, if_exists='replace', index=False)
 # #
 # print("✅ Data loaded successfully!")
+''' """
