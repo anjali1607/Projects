@@ -1,0 +1,30 @@
+storage:
+  catalog: "workspace"
+  schema: "default"
+  volume_name: "vehss_data"
+  raw_filename: "vehss_2022.csv"
+
+tables:
+  bronze: "vehss_medicare_2022_bronze"
+  silver: "vehss_medicare_2022_silver"
+  gold_funnel: "proj_004_feasibility_funnel"
+  gold_states: "proj_004_top_states"
+  gold_demo: "proj_004_demographic_summary"
+
+api:
+  base_url: "https://data.cdc.gov/resource/e28h-tx85.csv"
+  target_year: 2022
+  page_limit: 500000
+  timeout_seconds: 120
+  force_redownload: false
+
+protocol:
+  target_geo_level: "State"
+  target_topic: "Eye Health Conditions"
+  target_category: "Retinal Detachment and Defects"
+  top_n_states: 10
+  rollups:
+    age_id: "AGEALL"
+    gender_id: "GALL"
+    race_id: "ALLRACE"
+    risk_factor_id: "RFALL"
